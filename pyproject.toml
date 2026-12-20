@@ -9,7 +9,7 @@ authors = [
 ]
 dependencies = [
     "ar>=1.0.1",
-    "blint",
+    "blint>=4.2.0",
     "conan>=2.28.0",
     "huggingface-hub>=1.12.2",
     "meson>=1.11.1",
@@ -43,7 +43,7 @@ blint-db = 'blint_db.cli:main'
 
 [project.optional-dependencies]
 extended = [
-    "nyxstone>=0.1.1",
+    "blint[extended]>=4.2.0",
 ]
 dev = [
     "pytest>=9.0.3",
@@ -68,5 +68,3 @@ blint_db = ["inputs/*.csv"]
 addopts = "-q"
 testpaths = ["tests"]
 
-[tool.uv.sources]
-blint = { git = "https://github.com/owasp-dep-scan/blint", rev = "fc39d1202f550d701a9f6564230488aa96e8cc26" }
